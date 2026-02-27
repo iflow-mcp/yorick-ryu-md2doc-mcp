@@ -1,5 +1,5 @@
 [project]
-name = "md2doc"
+name = "iflow-mcp_yorick-ryu-md2doc"
 version = "0.1.3"
 description = "Markdown to DOCX conversion MCP Server"
 readme = "README.md"
@@ -89,4 +89,4 @@ target-version = ['py38']
 
 [tool.isort]
 profile = "black"
-line_length = 88 
+line_length = 88
